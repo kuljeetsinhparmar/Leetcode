@@ -8,3 +8,6 @@ All solved problems organized by pattern/category.
 
 ## MySQL
 - [Invalid Tweets](./LeetCode/Easy/Invalid%20Tweets) - *Easy*
+
+## Two Pointers
+- [Merge Sorted Array](./LeetCode/Easy/Merge%20Sorted%20Array) - *Easy*
