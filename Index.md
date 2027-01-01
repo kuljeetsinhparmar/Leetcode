@@ -14,3 +14,6 @@ All solved problems organized by pattern/category.
 
 ## Math & Geometry
 - [Perfect Number](./LeetCode/Easy/Perfect%20Number) - *Easy*
+
+## Binary Search
+- [First Bad Version](./LeetCode/Easy/First%20Bad%20Version) - *Easy*
