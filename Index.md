@@ -17,3 +17,6 @@ All solved problems organized by pattern/category.
 
 ## Binary Search
 - [First Bad Version](./LeetCode/Easy/First%20Bad%20Version) - *Easy*
+
+## String
+- [Second Largest Digit in a String](./LeetCode/Easy/Second%20Largest%20Digit%20in%20a%20String) - *Easy*
